@@ -29,16 +29,3 @@ $ git checkout feature/car_demo_interface
 $ cd <catkin_ws>/src/car_demo
 $ source build.bash
 ```
-
-# 4. Compile the original package & setup
-### Compile the original package
-```bash
-$ cd <catkin_ws>
-$ catkin build prius_msgs prius_msg_converter
-```
-
-### Setup
-```bash
-$ cd <catkin_ws>
-$ source devel/setup.bash
-```
